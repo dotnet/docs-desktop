@@ -44,7 +44,7 @@ namespace SDKSamples
             // focusScope1 is a StackPanel.
             FocusManager.SetFocusedElement(focusScope1, button2);
 
-            // Gets the focused element for focusScope 1
+            // Gets the focused element for focusScope1
             IInputElement focusedElement = FocusManager.GetFocusedElement(focusScope1);
             //</SnippetFocusGetSetFocusedElement>
 
