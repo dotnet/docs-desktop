@@ -61,9 +61,9 @@ The first step to creating a new app is opening Visual Studio and generating the
 
     :::image type="content" source="media/create-app-visual-studio/vs-start-3-name.png" alt-text="A screenshot of the 'configure your new project' dialog from Visual Studio 2026. The 'Project name' textbox has the word 'Names' in it and is highlighted with a red box. The 'Next' button is also highlighted with a red box.":::
 
-01. Finally, in the **Additional information** window, select **.NET 10.0 (Long Term Support)** for the **Framework** setting, and then select **Create**.
+01. Finally, on the page with the **Framework** setting, select **.NET 10.0 (Long Term Support)**, and then select **Create**.
 
-    :::image type="content" source="media/create-app-visual-studio/vs-start-4-framework.png" alt-text="A screenshot of the 'Additional information' dialog from Visual Studio 2026. The 'Framework' dropdown box has '.NET 10 (Long Term Support)' selected and highlighted with a red box. The 'Create' button is also highlighted with a red box.":::
+    :::image type="content" source="media/create-app-visual-studio/vs-start-4-framework.png" alt-text="Visual Studio 2026 showing Configure your new project with .NET 10.0 (Long Term Support) selected under Framework and Create highlighted.":::
 
 After Visual Studio generates the app, it opens the XAML designer window for the default window, _MainWindow_. If the designer isn't visible, double-click on the _MainWindow.xaml_ file in the **Solution Explorer** window to open the designer.
 
