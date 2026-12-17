@@ -4,6 +4,7 @@ description: Learn how to specify the position of a Windows Presentation Foundat
 ms.date: "03/30/2017"
 ms.service: dotnet-framework
 ms.update-cycle: 1825-days
+ai-usage: ai-assisted
 helpviewer_keywords:
   - "popups [WPF]"
   - "Popup control [WPF], placing"
@@ -32,7 +33,7 @@ The following illustration shows the image and the <xref:System.Windows.Controls
 
 This simple example demonstrates how to set the <xref:System.Windows.Controls.Primitives.Popup.PlacementTarget%2A> and <xref:System.Windows.Controls.Primitives.Popup.Placement%2A> properties, but by using the <xref:System.Windows.Controls.Primitives.Popup.PlacementRectangle%2A>, <xref:System.Windows.Controls.Primitives.Popup.HorizontalOffset%2A>, and <xref:System.Windows.Controls.Primitives.Popup.VerticalOffset%2A> properties, you have even more control over where the <xref:System.Windows.Controls.Primitives.Popup> is positioned.
 
-> ![NOTE]
+> [!NOTE]
 > Depending on your Windows settings related to handedness, the popup may be left or right-aligned when shown on the top or bottom. The previous image demonstrates right-handedness alignment, which places the popup to the left.
 
 <a name="Definitions"></a>
